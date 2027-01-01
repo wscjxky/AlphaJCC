@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+weights/
+*.engine
+*.onnx
+*.pt
+state_checkpoint.json
+v3_live.log
+v3_runner.pid
+.DS_Store

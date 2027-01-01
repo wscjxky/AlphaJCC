@@ -1,0 +1,26 @@
+# Example Layout Schema (Placeholder Only — Real Coordinates Not Distributed)
+# All screen ratios are normalized to [0.0, 1.0]. Populate with your own calibration.
+meta:
+  name: "example_device"
+  aspect_ratio: "16:9"
+  always_open_shop: false
+  always_open_equip: false
+
+hud:
+  stage_roi: [0.0, 0.0, 0.0, 0.0]
+  gold_roi: [0.0, 0.0, 0.0, 0.0]
+  level_roi: [0.0, 0.0, 0.0, 0.0]
+  hp_roi: [0.0, 0.0, 0.0, 0.0]
+
+board:
+  rows: 4
+  cols: 7
+  corners_normalized: []
+
+bench:
+  slots_count: 9
+  centers_normalized: []
+
+shop:
+  slots_count: 5
+  rois_normalized: []
