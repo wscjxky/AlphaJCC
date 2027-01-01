@@ -9,6 +9,13 @@
   <sub>实盘战绩展示：100% 本地纯视觉 AI 全自动排位已打上 <b>流光翡翠 IV</b>（三核心 3★ 满装 6 护卫，单局贾克斯输出 120,680 全场最佳）</sub>
 </p>
 
+<p align="center">
+  <img src="docs/04_4-3_artifact_anvil.jpg" width="760" alt="实战图Debug — YOLO11n 实时检测星级与神器锻造器" />
+</p>
+<p align="center">
+  <sub>实战视觉 Debug：实时框选场上/备战席 1★/2★ 星级与备战席神器锻造器（<code>anvil 0.93</code>）</sub>
+</p>
+
 > **开源范围与版权声明（All Rights Reserved）**  
 > 本仓库仅作为 **系统架构说明、数据契约（Schemas）与核心模块抽象接口规范（Interface-Only Showcase）** 公开展示。  
 > 涉及真实画面采集与触控驱动、OCR/视觉识别具体实现、双阶段模型权重与训练脚本、屏幕坐标标定、完整状态机对账、实时策略大脑及远程操控模块均为**闭源私有实现**，不在本仓库分发。未经作者明确书面许可，禁止对本仓库任何内容进行商业使用或二次分发。
@@ -49,6 +56,24 @@ flowchart LR
 
 3. **毫秒级多阵容策略与后期镜像对位**
    - 标准化 `Policy.decide(GameState) -> RoundPlan` 抽象接口，支持低费赌狗与高费速 8/9 运营双线切换、海克斯“留最优”博弈刷新、分职业防重装合成以及基于对手匹配冷却窗口的 180° 镜像站位规划。
+
+---
+
+## 实盘视觉检测与英雄图鉴展示
+
+<p align="center">
+  <img src="docs/00_all_6_overview.jpg" width="840" alt="YOLO11n 六场景实盘检测总览" />
+</p>
+<p align="center">
+  <sub>一阶段 YOLO11n 实盘六场景检出效果：三核 3★ 徽章、战利品蓝/金法球（<code>orb</code>）、锻造器（<code>anvil</code>）及满格备战席</sub>
+</p>
+
+<p align="center">
+  <img src="docs/all_hero_v2_qa_montage.jpg" width="840" alt="二阶段全英雄分类器真实图鉴抽检" />
+</p>
+<p align="center">
+  <sub>二阶段全英雄分类器真实对局采集图鉴抽检（自动静默采集 + 人工质检拼图）</sub>
+</p>
 
 ---
 

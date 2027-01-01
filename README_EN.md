@@ -9,6 +9,13 @@
   <sub>Live Ranked Milestone: 100% local pure-vision autonomous AI climbing to <b>Emerald IV</b> (triple 3★ core 6-Guardian comp, MVP 3★ Jax with 120,680 damage)</sub>
 </p>
 
+<p align="center">
+  <img src="docs/04_4-3_artifact_anvil.jpg" width="760" alt="Live Debug — YOLO11n Star & Artifact Anvil Detection" />
+</p>
+<p align="center">
+  <sub>Live Vision Debug: real-time YOLO11n detection of board/bench 1★/2★ units and bench artifact anvils (<code>anvil 0.93</code>)</sub>
+</p>
+
 > **Scope & Copyright Notice (All Rights Reserved)**  
 > This repository serves strictly as a **system architecture showcase, data contract specification, and interface-only SDK**.  
 > All proprietary runtime implementations—including frame capture & input drivers, OCR/CV parsers, dual-stage model weights and training pipelines, calibrated UI coordinates, state reconciliation logic, ranked strategy playbooks, and remote telemetry consoles—are **private and intentionally omitted**. No license is granted for redistribution or commercial use without explicit written permission from the author.
@@ -49,6 +56,24 @@ flowchart LR
 
 3. **Sub-Millisecond Strategic Policy & Mirror Positioning**
    - Clean `Policy.decide(GameState) -> RoundPlan` contract supporting multi-line comp routing (reroll vs. fast-8/9 tempo), keep-best augment rerolling, anti-duplicate role-based item crafting, and 180° late-game mirror positioning.
+
+---
+
+## Live Vision & Champion Classifier Showcase
+
+<p align="center">
+  <img src="docs/00_all_6_overview.jpg" width="840" alt="YOLO11n 6-Scene Live Detection Overview" />
+</p>
+<p align="center">
+  <sub>Stage-1 YOLO11n 6-scene live detection: 3★ core badges, loot orbs (<code>orb</code>), item anvils (<code>anvil</code>), and 9/9 bench under open shop</sub>
+</p>
+
+<p align="center">
+  <img src="docs/all_hero_v2_qa_montage.jpg" width="840" alt="Stage-2 Champion Classifier QA Montage" />
+</p>
+<p align="center">
+  <sub>Stage-2 real-match champion crop QA contact sheet (passive self-harvesting + visual quality audit)</sub>
+</p>
 
 ---
 
