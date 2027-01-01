@@ -2,6 +2,13 @@
 
 [English](README_EN.md) | **简体中文**
 
+<p align="center">
+  <img src="docs/emerald_ranked_showcase.jpg" width="460" alt="AlphaJCC 全自动排位打上流光翡翠 IV 实绩" />
+</p>
+<p align="center">
+  <sub>实盘战绩展示：100% 本地纯视觉 AI 全自动排位已打上 <b>流光翡翠 IV</b>（三核心 3★ 满装 6 护卫，单局贾克斯输出 120,680 全场最佳）</sub>
+</p>
+
 > **开源范围与版权声明（All Rights Reserved）**  
 > 本仓库仅作为 **系统架构说明、数据契约（Schemas）与核心模块抽象接口规范（Interface-Only Showcase）** 公开展示。  
 > 涉及真实画面采集与触控驱动、OCR/视觉识别具体实现、双阶段模型权重与训练脚本、屏幕坐标标定、完整状态机对账、实时策略大脑及远程操控模块均为**闭源私有实现**，不在本仓库分发。未经作者明确书面许可，禁止对本仓库任何内容进行商业使用或二次分发。

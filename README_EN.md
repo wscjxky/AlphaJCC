@@ -2,6 +2,13 @@
 
 **English** | [简体中文](README.md)
 
+<p align="center">
+  <img src="docs/emerald_ranked_showcase.jpg" width="460" alt="AlphaJCC Emerald IV Autonomous Ranked Showcase" />
+</p>
+<p align="center">
+  <sub>Live Ranked Milestone: 100% local pure-vision autonomous AI climbing to <b>Emerald IV</b> (triple 3★ core 6-Guardian comp, MVP 3★ Jax with 120,680 damage)</sub>
+</p>
+
 > **Scope & Copyright Notice (All Rights Reserved)**  
 > This repository serves strictly as a **system architecture showcase, data contract specification, and interface-only SDK**.  
 > All proprietary runtime implementations—including frame capture & input drivers, OCR/CV parsers, dual-stage model weights and training pipelines, calibrated UI coordinates, state reconciliation logic, ranked strategy playbooks, and remote telemetry consoles—are **private and intentionally omitted**. No license is granted for redistribution or commercial use without explicit written permission from the author.
